@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Habitaciones con aire acondicionado en Tumbes | Hospedaje Tumbesol</title>
-<meta name="description" content="Habitaciones cómodas con aire acondicionado y wifi de alta velocidad en Tumbes. Habitación simple y doble a precio económico. Reserva en línea o por WhatsApp.">
+<meta name="description" content="Habitaciones con aire acondicionado y wifi en Tumbes: simple a S/ 60 y doble a S/ 100 la noche, en zona segura con cochera. Reserva online o por WhatsApp.">
 <link rel="canonical" href="https://tumbesol.com/habitaciones.html">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#FA7401">
@@ -32,15 +32,70 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "@id": "https://tumbesol.com/#hospedaje",
+  "name": "Hospedaje Tumbesol",
+  "url": "https://tumbesol.com/",
+  "containsPlace": [
+    {
+      "@type": "HotelRoom",
+      "@id": "https://tumbesol.com/habitaciones.html#simple",
+      "name": "Habitación Simple",
+      "description": "Habitación con cama matrimonial, escritorio y ventana amplia. Ideal para el viajero de trabajo o quien viaja solo.",
+      "image": "https://tumbesol.com/img/habitacion-matrimonial-tumbes.jpg",
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 1 },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Wifi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "TV", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Baño privado", "value": true }
+      ]
+    },
+    {
+      "@type": "HotelRoom",
+      "@id": "https://tumbesol.com/habitaciones.html#doble",
+      "name": "Habitación Doble",
+      "description": "Habitación con dos camas, escritorio y cajonera. Perfecta para dos personas.",
+      "image": "https://tumbesol.com/img/habitacion-doble-aire-acondicionado-tumbes.jpg",
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 2 },
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Aire acondicionado", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Wifi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "TV", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Baño privado", "value": true }
+      ]
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Habitación Simple, por noche",
+      "itemOffered": { "@id": "https://tumbesol.com/habitaciones.html#simple" },
+      "priceSpecification": { "@type": "UnitPriceSpecification", "price": 60, "priceCurrency": "PEN", "unitText": "noche" },
+      "url": "https://reservas.tumbesol.com/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Habitación Doble, por noche",
+      "itemOffered": { "@id": "https://tumbesol.com/habitaciones.html#doble" },
+      "priceSpecification": { "@type": "UnitPriceSpecification", "price": 100, "priceCurrency": "PEN", "unitText": "noche" },
+      "url": "https://reservas.tumbesol.com/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="brand" href="index.html"><img src="img/tumbesol-logo.png" alt="Logo de Hospedaje Tumbesol"><span>Tumbesol</span></a>
+    <a class="brand" href="/"><img src="img/tumbesol-logo-128.webp" alt="Logo de Hospedaje Tumbesol" width="128" height="128"><span>Tumbesol</span></a>
     <nav>
       <ul class="nav-links" id="menu">
-        <li><a href="index.html">Inicio</a></li>
+        <li><a href="/">Inicio</a></li>
         <li><a href="habitaciones.html" class="active">Habitaciones</a></li>
         <li><a href="servicios.html">Servicios</a></li>
         <li><a href="ubicacion.html">Ubicación</a></li>
@@ -66,8 +121,8 @@
 
 <section>
   <div class="container grid grid-2" style="margin-top:1.2rem;max-width:900px">
-    <article class="room">
-      <img class="room-img" src="img/habitacion-matrimonial-tumbes.jpg" alt="Habitación simple con cama matrimonial, escritorio y ventana amplia en Tumbes" loading="lazy" width="1200" height="900">
+    <article class="room" id="simple">
+      <img class="room-img" src="img/habitacion-matrimonial-tumbes-800.webp" srcset="img/habitacion-matrimonial-tumbes-800.webp 800w, img/habitacion-matrimonial-tumbes.webp 1200w" sizes="(max-width: 520px) calc(100vw - 40px), 430px" alt="Habitación simple con cama matrimonial, escritorio y ventana amplia en Tumbes" loading="lazy" width="1200" height="900">
       <div class="body">
         <h3>Habitación Simple</h3>
         <p style="color:var(--gris)">Ideal para el viajero de trabajo o quien viaja solo.</p>
@@ -76,8 +131,8 @@
         <a class="btn btn-outline" href="https://reservas.tumbesol.com/">Reservar</a>
       </div>
     </article>
-    <article class="room">
-      <img class="room-img" src="img/habitacion-doble-aire-acondicionado-tumbes.jpg" alt="Habitación doble con dos camas, escritorio y cajonera en Tumbes" loading="lazy" width="1200" height="900">
+    <article class="room" id="doble">
+      <img class="room-img" src="img/habitacion-doble-aire-acondicionado-tumbes-800.webp" srcset="img/habitacion-doble-aire-acondicionado-tumbes-800.webp 800w, img/habitacion-doble-aire-acondicionado-tumbes.webp 1200w" sizes="(max-width: 520px) calc(100vw - 40px), 430px" alt="Habitación doble con dos camas, escritorio y cajonera en Tumbes" loading="lazy" width="1200" height="900">
       <div class="body">
         <h3>Habitación Doble</h3>
         <p style="color:var(--gris)">Perfecta para dos personas, con aire acondicionado y escritorio.</p>
@@ -101,7 +156,7 @@
         <li><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> <span>Ropa de cama limpia</span></li>
         <li><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> <span>Parqueo seguro para huéspedes</span></li>
       </ul>    </div>
-    <div class="media-box" style="display:grid;place-items:center;padding:2rem"><img src="img/tumbesol-logo.png" alt="" style="max-width:220px"></div>
+    <div class="media-box"><img class="photo" src="img/fachada-hospedaje-tumbesol-tumbes-720.webp" srcset="img/fachada-hospedaje-tumbesol-tumbes-720.webp 720w, img/fachada-hospedaje-tumbesol-tumbes.webp 1080w" sizes="(max-width: 880px) calc(100vw - 40px), 530px" alt="Entrada del Hospedaje Tumbesol en Tumbes, con reja de seguridad y letrero" loading="lazy" width="1080" height="745"></div>
   </div>
 </section>
 
@@ -117,11 +172,11 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand"><img src="img/tumbesol-logo.png" alt="Hospedaje Tumbesol"><strong style="font-family:'Poppins';color:#fff;font-size:1.2rem">Tumbesol</strong></div>
+        <div class="footer-brand"><img src="img/tumbesol-logo-128.webp" alt="Hospedaje Tumbesol" width="128" height="128" loading="lazy"><strong style="font-family:'Poppins';color:#fff;font-size:1.2rem">Tumbesol</strong></div>
         <p>Donde el sol de Tumbes te recibe seguro. Hotel económico y seguro en el distrito de Andrés Araujo Morán, Tumbes.</p>
       </div>
       <div><h4>Navegación</h4><ul class="footer-list">
-        <li><a href="index.html">Inicio</a></li><li><a href="habitaciones.html">Habitaciones</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="ubicacion.html">Ubicación</a></li><li><a href="contacto.html">Contacto</a></li>
+        <li><a href="/">Inicio</a></li><li><a href="habitaciones.html">Habitaciones</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="ubicacion.html">Ubicación</a></li><li><a href="contacto.html">Contacto</a></li>
       </ul></div>
       <div><h4>Contacto</h4><ul class="footer-list">
         <li>📱 WhatsApp / Tel: <a href="tel:+51982042481">982 042 481</a></li>
